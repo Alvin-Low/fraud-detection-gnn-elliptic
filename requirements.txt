@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# PyTorch & PyTorch Geometric
+# Installation may require platform-specific wheels
+torch
+torch-geometric
+
+networkx
+tqdm
+gradio
